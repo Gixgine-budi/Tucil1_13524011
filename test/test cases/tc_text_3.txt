@@ -1,0 +1,4 @@
+AABB
+ABBB
+ACCC
+ADDC

@@ -1,0 +1,5 @@
+AA#BC
+#ABBC
+CCD#E
+C#DDE
+EEEE#

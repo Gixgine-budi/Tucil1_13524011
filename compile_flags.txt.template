@@ -1,0 +1,11 @@
+# Compile flags template for clangd
+# Copy this file to 'compile_flags.txt' and update paths to match your config.bat
+
+-Isrc
+-IC:/opencv/include
+-IC:/glfw/include
+-Iimgui
+-Iimgui/backends
+-LC:/opencv/x64/mingw/lib
+-LC:/glfw/lib-mingw-w64
+-std=c++17

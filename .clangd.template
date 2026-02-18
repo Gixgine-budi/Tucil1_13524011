@@ -1,0 +1,21 @@
+# Clangd Configuration Template
+# Copy this file to '.clangd' and update paths to match your config.bat
+
+CompileFlags:
+  Add:
+    - -Isrc
+    # Update these paths to match your config.bat:
+    - -IC:/opencv/include
+    - -IC:/glfw/include
+    - -Iimgui
+    - -Iimgui/backends
+    - -LC:/opencv/x64/mingw/lib
+    - -LC:/glfw/lib-mingw-w64
+    - -lopencv_core490
+    - -lopencv_imgproc490
+    - -lopencv_highgui490
+    - -lopencv_imgcodecs490
+    - -lglfw3
+    - -lopengl32
+    - -lgdi32
+  CompilationDatabase: ""

@@ -1,0 +1,41 @@
+# User-specific configuration files (DO NOT COMMIT)
+config.bat
+config.mk
+.clangd
+compile_flags.txt
+
+# Build artifacts
+*.o
+*.obj
+
+# LaTeX build artifacts (only commit the PDF)
+doc/**
+!doc/laporan.pdf
+
+# Stray output files
+/output.png
+/output.txt
+imgui.ini
+
+# Large external libraries
+opencv/
+glfw-*/
+
+# IDE / editor
+.vscode/
+.cache/
+.vs/
+
+# Archives
+*.zip
+opencv-installer.exe
+
+# Temporary
+*.tmp
+*.log
+nul
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
